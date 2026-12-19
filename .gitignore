@@ -1,3 +1,6 @@
 venv/
+.venv/
 backups/
-
+__pycache__/
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,14 @@
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+# The game's entry point is the extensionless `chess` script
+extend-include = ["chess"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP", "I"]
+ignore = [
+    "E501",  # long draw_board(...) calls; not worth reflowing
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
